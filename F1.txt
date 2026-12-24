@@ -1,1 +1,3 @@
 I am learning Git
+I am learning git checkout command
+Git checkout is used to from one branch to another branch
