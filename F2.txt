@@ -1,4 +1,3 @@
 i am addding this line to check fast forward merge
 F2.txt is added in remote repo
 i am addded second line
-i am adding forth line
